@@ -1,2 +1,2 @@
 # lumo
-Ephemeral self-cleaning Azure demo environment CLI.
+Ephemeral self-cleaning Azure demo environment.
